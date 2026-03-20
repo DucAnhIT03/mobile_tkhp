@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "ConnectDucAnh",
+    "slug": "connectducanh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#000000" } },
+    "web": { "bundler": "metro" }
+  }
+}

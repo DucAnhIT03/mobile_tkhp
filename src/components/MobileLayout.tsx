@@ -11,7 +11,7 @@ export default function MobileLayout() {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const hideBottomNav = location.pathname.includes('/call') || location.pathname.includes('/chats/') || location.pathname.includes('/create') || location.pathname.includes('/edit-profile') || location.pathname.includes('/story');
+  const hideBottomNav = location.pathname.includes('/call') || location.pathname.includes('/chats/') || location.pathname.includes('/create') || location.pathname.includes('/edit-profile');
 
   const navItems = [
     { icon: Home, path: '/feed', label: 'Home' },
